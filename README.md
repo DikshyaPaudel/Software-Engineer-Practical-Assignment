@@ -10,6 +10,16 @@ A responsive, single-file profile webpage for a software engineer. All styling a
 - Single-pass typing animation with reduced-motion support
 - Copy email button with clipboard fallback and accessible feedback
 
+## Screenshots
+
+### Desktop
+
+![Desktop profile layout](Desktop.png)
+
+### Mobile
+
+<img src="mobile.png" alt="Mobile profile layout" width="320">
+
 ## Open the project
 
 Double-click `index.html` to open it in your browser. No installation or server is required.
